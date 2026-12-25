@@ -19,14 +19,21 @@ public class BaseballRepository {
     }
 
     private static final RowMapper<BaseballDomain> baseballDomainRowMapper = (rs, i) -> {
-        Integer id = rs.getInt("id");
-        String name = rs.getString("name");
+        Integer id = rs.getInt("t_id");
+        String name = rs.getString("t_name");
         Date date = rs.getDate("established_date");
-        return new BaseballDomain(id, name, date);
+        String stadium = rs.getStadium("s_name");
+        return new BaseballDomain(id, name, date,stadium);
     };
 
     public List<BaseballDomain> findAll() {
-        String sql = "SELECT id,name,established_date FROM teams";
+        String sql = "SELECT t.id,t.name,established_date,s.name\r\n" + //
+                        "FROM teams AS t\r\n" + //
+                        "INNER JOIN\r\n" + //
+                        "stadiums AS s\r\n" + //
+                        "ON\r\n" + //
+                        "t.stadium_id = s.id\r\n" + //
+                        "ORDER BY established_date;";
 
         List<BaseballDomain> baseballDomainList = template.query(sql, baseballDomainRowMapper);
 

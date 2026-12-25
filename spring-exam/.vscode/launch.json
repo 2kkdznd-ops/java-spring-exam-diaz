@@ -7,6 +7,16 @@
       "mainClass": "com.example.spring.SpringExamApplication",
       "envFile": "${workspaceFolder}/.env",
       "projectName": "spring-exam"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-SpringExamApplication<come.example.exam.spring-spring-exam>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.example.spring.SpringExamApplication",
+      "projectName": "come.example.exam.spring-spring-exam",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
     }
   ]
 }

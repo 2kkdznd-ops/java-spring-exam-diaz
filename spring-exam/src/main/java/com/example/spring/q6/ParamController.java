@@ -2,6 +2,7 @@ package com.example.spring.q6;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 
 /**
  * リクエストパラメータ<code>linkTo</code>の値を見て、フォーワード先を切り替えなさい。
@@ -17,8 +18,15 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class ParamController {
 
     @GetMapping(value = "/q6")
-    public String gotoq6() {
-
-        return "";
+    public String gotoq6(@RequestParam("linkTo")String linkto) throws RuntimeException{
+      
+        if(linkto.equals("1")){
+            return "6/first";
+        }else if(linkto.equals("2")){
+            return "6/second";
+        }else{
+            throw new RuntimeException();
+        }
+        
     }
 }

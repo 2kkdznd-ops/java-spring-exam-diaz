@@ -6,16 +6,21 @@ public class BaseballDomain {
     private Integer id;
     private String name;
     private Date establishedDate;
+    private String stadium;
 
     public BaseballDomain() {
     }
 
-    public BaseballDomain(Integer id, String name, Date establishedDate) {
-        super();
+   
+
+    public BaseballDomain(Integer id, String name, Date establishedDate, String stadium) {
         this.id = id;
         this.name = name;
         this.establishedDate = establishedDate;
+        this.stadium = stadium;
     }
+
+
 
     public Integer getId() {
         return id;
@@ -39,5 +44,17 @@ public class BaseballDomain {
 
     public void setEstablishedDate(Date establishedDate) {
         this.establishedDate = establishedDate;
+    }
+
+
+
+    public String getStadium() {
+        return stadium;
+    }
+
+
+
+    public void setStadium(String stadium) {
+        this.stadium = stadium;
     }
 }
