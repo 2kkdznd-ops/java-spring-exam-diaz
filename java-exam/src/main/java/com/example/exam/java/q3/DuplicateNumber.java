@@ -1,5 +1,9 @@
 package com.example.exam.java.q3;
 
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Set;
+
 /**
  * Q3. 配列NUMBERSに含まれる値のうち、2回以上出現する数値をすべて出力しなさい。
  */
@@ -19,6 +23,25 @@ public class DuplicateNumber {
             48, 94, 4, 95, 86, 96, 48, 97, 70, 98, 72, 99, 96, 100, 85 };
 
     public static void main(String[] args) {
+        Map<Integer,Integer> map = new HashMap<>();
+		for(int num : NUMBERS) {
+			Integer count = map.get(num);
+			if(count == null) {
+				count = 1;
+			} else {
+				count++;
+			}
+			map.put(num, count);
+		}
+
+        Set<Integer> set = map.keySet();
+        for(int key : set){
+            Integer count = map.get(key);
+            if(count >= 2){
+                System.out.println(key + " ");
+            }
+        }
+		
     }
 
 }

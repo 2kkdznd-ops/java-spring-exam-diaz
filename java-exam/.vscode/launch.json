@@ -3,6 +3,34 @@
   "configurations": [
     {
       "type": "java",
+      "name": "DuplicateNumber",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q3.DuplicateNumber",
+      "projectName": "com.example.exam.java-java-exam"
+    },
+    {
+      "type": "java",
+      "name": "Reverse",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q2.Reverse",
+      "projectName": "com.example.exam.java-java-exam"
+    },
+    {
+      "type": "java",
+      "name": "Sum",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q1.Sum",
+      "projectName": "com.example.exam.java-java-exam"
+    },
+    {
+      "type": "java",
+      "name": "App",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.App",
+      "projectName": "com.example.exam.java-java-exam"
+    },
+    {
+      "type": "java",
       "name": "Sum",
       "request": "launch",
       "mainClass": "com.example.exam.java.q1.Sum",
