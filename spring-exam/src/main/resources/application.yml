@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: spring-exam
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${pghost}:${pgport}/${pgdatabase}
+    username: ${pguser}
+    password: ${pgpassword}
+  sql:
+    init:
+      mode: always
+      schema-locations:
+      - classpath*:db/schema.sql
+      data-locations:
+      - classpath*:db/data.sql
+logging:
+  level:
+    web: DEBUG
+    '[org.springframework.jdbc]': DEBUG

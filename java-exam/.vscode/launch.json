@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Sum",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q1.Sum",
+      "projectName": "java-exam"
+    },
+    {
+      "type": "java",
+      "name": "Reverse",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q2.Reverse",
+      "projectName": "java-exam"
+    },
+    {
+      "type": "java",
+      "name": "DuplicateNumber",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q3.DuplicateNumber",
+      "projectName": "java-exam"
+    },
+    {
+      "type": "java",
+      "name": "CardMain",
+      "request": "launch",
+      "mainClass": "com.example.exam.java.q4.CardMain",
+      "projectName": "java-exam"
+    }
+  ]
+}

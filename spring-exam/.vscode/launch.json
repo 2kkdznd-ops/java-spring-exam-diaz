@@ -1,0 +1,12 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SpringExamApplication",
+      "request": "launch",
+      "mainClass": "com.example.spring.SpringExamApplication",
+      "envFile": "${workspaceFolder}/.env",
+      "projectName": "spring-exam"
+    }
+  ]
+}

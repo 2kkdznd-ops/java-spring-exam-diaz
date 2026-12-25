@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web問題</title>
+</head>
+<body>
+
+  <header>
+    <h1>Web問題</h1>
+    <p>問5から問8に回答してください。</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>
+        <a href="/q5">問5</a>
+      </h2>
+      <p>間違ったパスを修正して正しく画面が表示されるようにしてください。</p>
+      <p>(WrongPathControllerを編集して上記のリンクから呼び出せるようにすること)</p>
+    </section>
+
+    <section>
+      <h2>
+        <a href="/q6?linkTo=1">問6-1</a>
+        <a href="/q6?linkTo=2">問6-2</a>
+      </h2>
+      <p>linkToパラメータの値によって表示画面を切り替えてください。</p>
+    </section>
+
+    <section>
+      <h2>
+        <a href="/q7">問7</a>
+      </h2>
+      <p>
+        入力チェックを追加してください。
+      </p>
+      <article>
+        <p>エラー時は、下記のエラーメッセージを出してください。</p>
+        <ul>
+          <li>
+            「左のテキストボックスには数値を入力してください。」
+          </li>
+          <li>
+            「右のテキストボックスには数値を入力してください。」
+          </li>
+        </ul>
+      </article>
+      <article>
+        <p>以下の点に気を付けてください。</p>
+        <ul>
+          <li>
+            1つ未入力の場合はエラーは一つのみです。
+          </li>
+          <li>
+            エラーが出た場合は計算結果を出力しないでください。
+          </li>
+        </ul>
+        <small>
+          ※Thymeleafを使用する場合、HTMLのエラー表示の部分はなかなかソラで書くことが難しいです。
+          そのためエラーがある場合はメッセージをスコープに入れてそれをHTMLに表示するなど、上記の仕様が満たせられる&amp;自分が実現できる技術を使ってください
+        </small>
+      </article>
+    </section>
+
+    <section>
+      <h2>
+        <a href="/q8">問8</a>
+      </h2>
+      <p>遷移先の設問に答えてください。</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <hr>
+    <p>お疲れさまでした。</p>
+  </footer>
+</body>
+</html>
